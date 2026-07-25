@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Sat Jul 25 15:07:04 2026 as: nmap -sV -p 1-9000 -T4 -oX sample_output/full_audit_report.xml 127.0.0.1 -->
+<nmaprun scanner="nmap" args="nmap -sV -p 1-9000 -T4 -oX sample_output/full_audit_report.xml 127.0.0.1" start="1784992024" startstr="Sat Jul 25 15:07:04 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="9000" services="1-9000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1784992024" endtime="1784992024"><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="8998">
+<extrareasons reason="reset" count="8998" proto="tcp" ports="1-2023,2026-9000"/>
+</extraports>
+<port protocol="tcp" portid="2024"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+<port protocol="tcp" portid="2025"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+</ports>
+<times srtt="3" rttvar="0" to="100000"/>
+</host>
+<runstats><finished time="1784992024" timestr="Sat Jul 25 15:07:04 2026" summary="Nmap done at Sat Jul 25 15:07:04 2026; 1 IP address (1 host up) scanned in 0.37 seconds" elapsed="0.37" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
